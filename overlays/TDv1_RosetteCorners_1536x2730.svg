@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="2730" viewBox="0 0 1536 2730">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%" gradientTransform="rotate(15)">
+      <stop offset="0%" stop-color="#C99A3A"/>
+      <stop offset="100%" stop-color="#E3C06B"/>
+    </linearGradient>
+    <!-- Rosette tile (simple 4-petal + ring) -->
+    <g id="rosette" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="0" cy="0" r="16"/>
+      <path d="M0,-12c6,3 6,21 0,24c-6,-3 -6,-21 0,-24z"/>
+      <path d="M-12,0c3,-6 21,-6 24,0c-3,6 -21,6 -24,0z"/>
+    </g>
+  </defs>
+
+  <!-- Overlay piping (two strokes). Inset 12px keeps strokes fully on-canvas. -->
+  <rect x="12" y="12" width="1512" height="2706" rx="40" ry="40"
+        fill="none" stroke="url(#gold)" stroke-width="6"
+        stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <rect x="24" y="24" width="1488" height="2682" rx="28" ry="28"
+        fill="none" stroke="url(#gold)" stroke-width="3"
+        stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+
+  <!-- Corner filigree arcs (subtle, inside inner stroke) -->
+  <path d="M120,420 Q120,120 420,120" fill="none" stroke="url(#gold)" stroke-width="3"
+        stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  <path d="M1416,420 Q1416,120 1116,120" fill="none" stroke="url(#gold)" stroke-width="3"
+        stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  <path d="M120,2310 Q120,2610 420,2610" fill="none" stroke="url(#gold)" stroke-width="3"
+        stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  <path d="M1416,2310 Q1416,2610 1116,2610" fill="none" stroke="url(#gold)" stroke-width="3"
+        stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+
+  <!-- Rosettes placed just inside inner stroke corners -->
+  <use href="#rosette" x="156" y="156"/>
+  <use href="#rosette" x="1380" y="156"/>
+  <use href="#rosette" x="156" y="2574"/>
+  <use href="#rosette" x="1380" y="2574"/>
+</svg>

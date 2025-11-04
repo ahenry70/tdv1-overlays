@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1820" viewBox="0 0 1024 1820">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%" gradientTransform="rotate(15)">
+      <stop offset="0%" stop-color="#C99A3A"/>
+      <stop offset="100%" stop-color="#E3C06B"/>
+    </linearGradient>
+    <g id="rosette" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="0" cy="0" r="11"/>
+      <path d="M0,-9c5,2.5 5,15 0,17.5c-5,-2.5 -5,-15 0,-17.5z"/>
+      <path d="M-9,0c2.5,-5 15,-5 17.5,0c-2.5,5 -15,5 -17.5,0z"/>
+    </g>
+  </defs>
+
+  <rect x="12" y="12" width="1000" height="1796" rx="26" ry="26"
+        fill="none" stroke="url(#gold)" stroke-width="6"
+        stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  <rect x="24" y="24" width="976" height="1772" rx="18" ry="18"
+        fill="none" stroke="url(#gold)" stroke-width="3"
+        stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+
+  <path d="M96,300 Q96,96 300,96" fill="none" stroke="url(#gold)" stroke-width="3"
+        stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  <path d="M928,300 Q928,96 724,96" fill="none" stroke="url(#gold)" stroke-width="3"
+        stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  <path d="M96,1520 Q96,1724 300,1724" fill="none" stroke="url(#gold)" stroke-width="3"
+        stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  <path d="M928,1520 Q928,1724 724,1724" fill="none" stroke="url(#gold)" stroke-width="3"
+        stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+
+  <use href="#rosette" x="124" y="124"/>
+  <use href="#rosette" x="900" y="124"/>
+  <use href="#rosette" x="124" y="1696"/>
+  <use href="#rosette" x="900" y="1696"/>
+</svg>
